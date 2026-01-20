@@ -1,0 +1,19 @@
+# Core
+python-dotenv>=1.0.0
+
+# LangChain + LangGraph
+langchain>=0.2.0
+langgraph>=0.0.40
+langchain-community>=0.2.0
+
+# LLM Providers
+langchain-groq>=0.1.5
+langchain-google-genai>=1.0.0
+
+# Tools
+tavily-python>=0.3.3
+
+# (For next steps – backend & UI)
+fastapi>=0.110.0
+uvicorn>=0.29.0
+streamlit>=1.32.0
